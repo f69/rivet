@@ -18,7 +18,7 @@ dependencies:
   postgres: ^3.5.9
   watcher: ^1.1.4
   args: ^2.4.0
-  analyzer: ^8.0.0
+  analyzer: any
   shelf: ^1.4.0
   serverpod: ^2.9.2
   relic: ^0.10.0
